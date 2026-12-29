@@ -7,7 +7,7 @@
 <title>Servicios de datos, hojas de cálculo y bases de datos | La Tierra Resource Intelligence</title>
 <link rel="stylesheet" href="../style.css">
 <style>
-.data-intro{padding:58px 0 38px;border-bottom:1px solid var(--border);background:var(--paper-light)}
+ .data-intro{padding:58px 0 38px;border-bottom:1px solid var(--border);background:var(--paper-light)}
 .data-intro h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.2;margin:0 0 16px;color:var(--navy)}
 .data-intro p{max-width:850px;margin:0 0 18px}
 .data-layout{padding:45px 0 60px;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,0.9fr);gap:50px}
@@ -20,7 +20,15 @@
 .data-button{display:inline-block;background:var(--navy);color:var(--white);padding:13px 18px;text-decoration:none;font-weight:700;overflow-wrap:anywhere}
 .data-button:hover{background:var(--copper-dark);color:var(--white)}
 .data-note{color:var(--muted);font-size:0.9rem}
+.data-prices{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--border);margin:0 0 16px}
+.data-prices th,.data-prices td{padding:11px 14px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.data-prices thead th{background:var(--navy);color:var(--white);font-size:.92rem}
+.data-prices th:last-child,.data-prices td:last-child{text-align:right;white-space:nowrap}
+.data-prices tbody tr:last-child td{border-bottom:0}
+.data-quote-list{padding-left:1.3rem;margin:0}
+.data-quote-list li{margin-bottom:7px}
 @media(max-width:800px){.data-layout{grid-template-columns:1fr;gap:4px}.data-intro{padding-top:38px}}
+@media(max-width:420px){.data-prices th,.data-prices td{padding:9px 10px;font-size:.9rem}}
 </style>
 </head>
 <body>
@@ -49,11 +57,48 @@
 <p>La Tierra Resource Intelligence ofrece asistencia a particulares, empresas y organizaciones para crear, organizar y gestionar hojas de cálculo, bases de datos y otros recursos de información.</p>
 <p class="data-note">Se aceptan proyectos pequeños y trabajos puntuales. Los servicios se definen según las necesidades del cliente.</p>
 </div></section>
-<div class="page-container data-layout"><div><section class="data-section"><h3>Hojas de cálculo y Excel</h3><p>Creación, modificación y organización de hojas de cálculo para llevar registros, inventarios, proyectos y otros datos. Incluye fórmulas, formatos y tablas de seguimiento.</p></section>
+<div class="page-container data-layout"><div>
+<section class="data-section"><h3>Hojas de cálculo y Excel</h3><p>Creación, modificación y organización de hojas de cálculo para llevar registros, inventarios, proyectos y otros datos. Incluye fórmulas, formatos y tablas de seguimiento.</p></section>
 <section class="data-section"><h3>Diseño de bases de datos</h3><p>Diseño de bases de datos relacionales, organización de tablas y relaciones, migración desde hojas de cálculo y creación de consultas SQL según las necesidades del proyecto.</p></section>
 <section class="data-section"><h3>Conversión y organización de datos</h3><p>Conversión de tablas de PDF a Excel, transformación de archivos CSV, consolidación de registros y depuración de datos. La viabilidad depende de la calidad y el formato de los documentos originales.</p></section>
-<section class="data-section"><h3>Informes e instrucción práctica</h3><p>Resúmenes, gráficos e informes a partir de datos proporcionados por el cliente. También se ofrece instrucción individual en Excel y gestión de información.</p></section></div>
-<aside class="data-side"><h3>Solicitar información</h3><p>Para consultar un proyecto, escriba una breve descripción de la asistencia que necesita. No es necesario enviar registros privados en el primer mensaje.</p>
+<section class="data-section"><h3>Informes e instrucción práctica</h3><p>Resúmenes, gráficos e informes a partir de datos proporcionados por el cliente. También se ofrece instrucción individual en Excel y gestión de información.</p></section>
+<section class="data-section" id="pricing">
+<h3>Servicios y tarifas iniciales</h3>
+<table class="data-prices">
+<thead><tr><th scope="col">Servicio</th><th scope="col">Tarifa inicial (USD)</th></tr></thead>
+<tbody>
+<tr><td>Conversión de PDF a Excel</td><td>$65</td></tr>
+<tr><td>Depuración y organización de hojas de cálculo</td><td>$75</td></tr>
+<tr><td>Digitalización de registros e ingreso de datos</td><td>$75</td></tr>
+<tr><td>Desarrollo de hojas de cálculo a la medida</td><td>$100</td></tr>
+<tr><td>Consolidación de hojas de cálculo</td><td>$100</td></tr>
+<tr><td>Recopilación y estandarización de datos</td><td>$150</td></tr>
+<tr><td>Consultas SQL e informes personalizados</td><td>$125</td></tr>
+</tbody>
+</table>
+</section>
+<section class="data-section">
+<h3>Servicios sujetos a cotización</h3>
+<ul class="data-quote-list">
+<li>Diseño y desarrollo de bases de datos</li>
+<li>Migración e integración de datos</li>
+<li>Cartografía SIG y análisis espacial</li>
+<li>Visualización de datos y tableros de análisis</li>
+<li>Recopilación de registros históricos</li>
+<li>Búsqueda de literatura científica</li>
+<li>Redacción, revisión y edición de textos técnicos</li>
+<li>Traducción técnica del español al inglés</li>
+<li>Servicios de investigación y análisis a la medida</li>
+<li>Capacitación individual en hojas de cálculo y gestión de datos</li>
+</ul>
+</section>
+<section class="data-section">
+<h3>Cotización de proyectos</h3>
+<p>Las tarifas iniciales corresponden a proyectos de alcance limitado. El valor definitivo depende del volumen, la complejidad, el estado y el formato de los materiales de origen, así como de los entregables requeridos.</p>
+<p>Se ofrece una cotización inicial sin compromiso. Según la naturaleza y el alcance del proyecto, se podrá establecer un precio fijo o una tarifa por hora.</p>
+</section>
+</div>
+<aside class="data-side"><h3>Solicitar una cotización</h3><p>Indique brevemente la asistencia que requiere, los materiales disponibles, el resultado esperado y el plazo previsto. No es necesario enviar registros privados en el primer mensaje.</p>
 <a class="data-button" href="mailto:contact@latierraintelligence.com?subject=Consulta%20sobre%20servicios%20de%20datos">contact@latierraintelligence.com</a>
 <p style="margin-top:18px"><a href="../es.html">Volver a la página principal</a></p>
 </aside></div>

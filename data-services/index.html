@@ -7,7 +7,7 @@
 <title>Data, Spreadsheet &amp; Database Services | La Tierra Resource Intelligence</title>
 <link rel="stylesheet" href="../style.css">
 <style>
-.data-intro{padding:58px 0 38px;border-bottom:1px solid var(--border);background:var(--paper-light)}
+ .data-intro{padding:58px 0 38px;border-bottom:1px solid var(--border);background:var(--paper-light)}
 .data-intro h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.2;margin:0 0 16px;color:var(--navy)}
 .data-intro p{max-width:850px;margin:0 0 18px}
 .data-layout{padding:45px 0 60px;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,0.9fr);gap:50px}
@@ -20,7 +20,15 @@
 .data-button{display:inline-block;background:var(--navy);color:var(--white);padding:13px 18px;text-decoration:none;font-weight:700;overflow-wrap:anywhere}
 .data-button:hover{background:var(--copper-dark);color:var(--white)}
 .data-note{color:var(--muted);font-size:0.9rem}
+.data-prices{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--border);margin:0 0 16px}
+.data-prices th,.data-prices td{padding:11px 14px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.data-prices thead th{background:var(--navy);color:var(--white);font-size:.92rem}
+.data-prices th:last-child,.data-prices td:last-child{text-align:right;white-space:nowrap}
+.data-prices tbody tr:last-child td{border-bottom:0}
+.data-quote-list{padding-left:1.3rem;margin:0}
+.data-quote-list li{margin-bottom:7px}
 @media(max-width:800px){.data-layout{grid-template-columns:1fr;gap:4px}.data-intro{padding-top:38px}}
+@media(max-width:420px){.data-prices th,.data-prices td{padding:9px 10px;font-size:.9rem}}
 </style>
 </head>
 <body>
@@ -49,11 +57,48 @@
 <p>La Tierra Resource Intelligence assists individuals, businesses, and organizations with creating, organizing, and managing spreadsheets, databases, and other information resources.</p>
 <p class="data-note">Small, one-time projects are welcome. Services are scoped to the client’s needs.</p>
 </div></section>
-<div class="page-container data-layout"><div><section class="data-section"><h3>Spreadsheets &amp; Excel</h3><p>Creation, modification, and organization of spreadsheets for records, inventories, projects, and other information. Assistance can include formulas, formatting, and tracking tables.</p></section>
+<div class="page-container data-layout"><div>
+<section class="data-section"><h3>Spreadsheets &amp; Excel</h3><p>Creation, modification, and organization of spreadsheets for records, inventories, projects, and other information. Assistance can include formulas, formatting, and tracking tables.</p></section>
 <section class="data-section"><h3>Database Design &amp; Development</h3><p>Relational database design, table and relationship organization, migration from spreadsheets, and SQL queries according to project requirements.</p></section>
 <section class="data-section"><h3>Document Conversion &amp; Data Organization</h3><p>PDF-to-Excel table conversion, CSV conversions, record consolidation, and data cleanup. Results depend on the quality and format of source documents.</p></section>
-<section class="data-section"><h3>Reporting &amp; Practical Instruction</h3><p>Summaries, charts, and reports based on information provided by the client. Individual instruction in Excel and practical information management is also available.</p></section></div>
-<aside class="data-side"><h3>Request Information</h3><p>To inquire about a project, describe the assistance you need. You do not need to send private records in your initial message.</p>
+<section class="data-section"><h3>Reporting &amp; Practical Instruction</h3><p>Summaries, charts, and reports based on information provided by the client. Individual instruction in Excel and practical information management is also available.</p></section>
+<section class="data-section" id="pricing">
+<h3>Services &amp; Starting Prices</h3>
+<table class="data-prices">
+<thead><tr><th scope="col">Service</th><th scope="col">Starting price (USD)</th></tr></thead>
+<tbody>
+<tr><td>PDF-to-Excel conversion</td><td>$65</td></tr>
+<tr><td>Spreadsheet cleanup and organization</td><td>$75</td></tr>
+<tr><td>Records digitization and data entry</td><td>$75</td></tr>
+<tr><td>Custom spreadsheet development</td><td>$100</td></tr>
+<tr><td>Spreadsheet consolidation</td><td>$100</td></tr>
+<tr><td>Data compilation and standardization</td><td>$150</td></tr>
+<tr><td>Custom SQL queries and reporting</td><td>$125</td></tr>
+</tbody>
+</table>
+</section>
+<section class="data-section">
+<h3>Services Available by Quotation</h3>
+<ul class="data-quote-list">
+<li>Database design and development</li>
+<li>Data migration and integration</li>
+<li>GIS mapping and spatial analysis</li>
+<li>Data visualization and analytical dashboards</li>
+<li>Historical records compilation</li>
+<li>Scientific literature research</li>
+<li>Technical writing, review, and editing</li>
+<li>Spanish-to-English technical translation</li>
+<li>Customized research and analytical services</li>
+<li>Individual instruction in spreadsheet and data management</li>
+</ul>
+</section>
+<section class="data-section">
+<h3>Project Estimates</h3>
+<p>Starting prices apply to projects of limited scope. Final pricing depends on the volume, complexity, condition, and format of the source materials, as well as the requested deliverables.</p>
+<p>An initial estimate is provided without obligation. Projects may be priced on a fixed-fee or hourly basis, depending on their nature and scope.</p>
+</section>
+</div>
+<aside class="data-side"><h3>Request an Estimate</h3><p>Please describe the assistance you need, the available source materials, desired outcome, and anticipated completion date. You do not need to send private records in your initial message.</p>
 <a class="data-button" href="mailto:contact@latierraintelligence.com?subject=Data%20Services%20Inquiry">contact@latierraintelligence.com</a>
 <p style="margin-top:18px"><a href="../index.html">Return to homepage</a></p>
 </aside></div>
